@@ -1,4 +1,8 @@
 node_modules/
+.venv/
+.pytest_cache/
+__pycache__/
+*.py[cod]
 .next/
 out/
 next-env.d.ts
